@@ -1,0 +1,47 @@
+# Builds the website and the PDF version of the CV, then publishes both on GitHub Pages.
+# Runs on every change pushed to the main branch, or by hand from the Actions tab.
+name: Build site and CV PDF
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render cv.html to Mathilde_Michel_CV.pdf
+        run: |
+          google-chrome --headless=new --no-sandbox --disable-gpu \
+            --no-pdf-header-footer --virtual-time-budget=15000 \
+            --print-to-pdf="$GITHUB_WORKSPACE/Mathilde_Michel_CV.pdf" \
+            "file://$GITHUB_WORKSPACE/cv.html"
+          ls -l Mathilde_Michel_CV.pdf
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
