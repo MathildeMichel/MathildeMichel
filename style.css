@@ -1,0 +1,71 @@
+/* VOICE: calm, precise, a researcher's logbook rather than a brochure
+   IDEA: a field recording sheet; the site reads like a spectrogram of the ocean
+   PICTURE: a drawn spectrogram of blue whale Z-calls over a deep-sea band, then field photos
+   COLOUR and TYPE: sea teal dominant, light lagoon blue support, warm sand ground, orange as the one sharp accent; Fraunces + Source Sans 3
+   LAYOUT: full-width bands, content to 1180px, research as alternating image/text rows */
+:root{color-scheme:light;
+  --bg:light-dark(#fbf9f6,#0e1f22);--sand:light-dark(#ece6e1,#13292c);--card:light-dark(#ffffff,#142b2e);--ink:light-dark(#16353a,#e6f0f1);
+  --body:light-dark(#3a4d51,#bccdd0);--muted:light-dark(#5f6f72,#8ea6aa);--line:light-dark(#ddd3cb,#24403f);
+  --sea:light-dark(#176f78,#82c5cc);--soft:light-dark(#cfe6e9,#1d3a3d);
+  --deep:#176f78;--deep2:#2a8a95;--foam:#d4eef1;--spec:#ffa42d;
+  --ph1:light-dark(#e7e0d9,#16302f);--ph2:light-dark(#efe9e3,#12282a);
+  --display:Fraunces,Georgia,serif;--text:"Source Sans 3","Segoe UI",system-ui,sans-serif}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip}
+a{color:var(--sea)}a:focus-visible,button:focus-visible{outline:2px solid var(--sea);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:22px;line-height:1.2}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band{padding-block:clamp(40px,6vw,80px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* header */
+.top{position:sticky;top:0;z-index:5;background:var(--card);color:var(--ink);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;min-height:64px;padding-block:8px}
+.brand{font-family:var(--display);font-size:21px;font-weight:600;color:var(--sea);text-decoration:none;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:2px 4px}
+.nav a{color:var(--ink);text-decoration:none;font-size:16px;padding:10px 12px;border-radius:4px;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{color:var(--sea);background:var(--soft)}
+.nav a[aria-current=page]{color:var(--sea);box-shadow:inset 0 -2px 0 var(--spec)}
+
+/* page title band (inner pages) */
+.head{background:var(--sand);color:var(--ink);padding-block:clamp(36px,5vw,64px) clamp(30px,4vw,48px)}
+.head h1{font-size:clamp(34px,4.6vw,52px);color:var(--sea)}
+.head p{margin-top:12px;color:var(--body);font-size:18px}
+
+/* image slots: a placeholder shows until a file with that name is added */
+.ph{position:relative;aspect-ratio:3/2;border-radius:6px;overflow:hidden;background:repeating-linear-gradient(135deg,var(--ph1) 0 14px,var(--ph2) 14px 28px);display:grid;place-items:center;border:1px dashed var(--line)}
+.ph::before{content:"Image à ajouter\A" attr(data-file);white-space:pre;text-align:center;font-size:14px;line-height:1.5;color:var(--muted);padding:16px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph:has(img){border-style:solid}
+figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
+
+/* lists of references, shared with the CV */
+h4{font-size:13px;letter-spacing:.04em;color:var(--muted);margin:26px 0 10px;font-weight:700}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{margin-bottom:12px;font-size:16px;color:var(--body);padding-left:14px;border-left:2px solid var(--soft)}
+.pubs .me{font-weight:700;color:var(--ink)}.pubs em{color:var(--ink)}
+.pubs a{color:var(--sea);text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.pubs a.t{font-weight:inherit;color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.pubs a.t:hover{text-decoration-color:var(--sea)}
+.pubs .venue{color:var(--sea)}
+
+/* footer */
+.foot{background:var(--deep);color:#e3f1f3;padding-bottom:env(safe-area-inset-bottom,0px)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px;padding-block:40px}
+.foot h2{font-size:24px;color:#fff;margin-bottom:8px}
+.foot a{color:#e6f1f4}
+.foot .mail{font-size:18px;user-select:all}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid rgba(255,255,255,.4);border-radius:4px;text-decoration:none;color:#e6f1f4;font-size:15px}
+.links a:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.small{font-size:14px;color:#d4eef1}
+.links a i{margin-right:8px;font-size:18px;color:var(--foam)}
+.mail i{color:var(--foam);margin-right:4px}
+.ph.fit:has(img){background:#fff}
+.ph.fit img{object-fit:contain;padding:10px}
+.hero .links a{color:var(--sea);border-color:var(--sea)}
+.hero .links a:hover{background:var(--soft);border-color:var(--sea)}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Research · Mathilde Michel</title>
+<meta name="claude:search" content="Research page of a cetacean bioacoustics website, with one illustrated section per project: whales in the Mediterranean and the Indian Ocean, monitoring design, dolphins and open-source acoustic tools. Each section has an image, a short text and key papers.">
+<meta name="description" content="Mathilde Michel, postdoctoral researcher in cetacean bioacoustics and quantitative ecology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Mathilde Michel</a><nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="research.html" aria-current=page>Research</a><a href="publications.html">Publications</a><a href="fieldwork.html">Fieldwork</a><a href="cv.html">CV</a></nav></div></header>
+
+<style>
+.topic{display:flow-root;padding-block:clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
+.topic > figure{float:left;width:min(44%,500px);margin:6px 40px 18px 0}
+.topic:nth-child(even) > figure{float:right;margin:6px 0 18px 40px}
+.topic .txt > * + *{margin-top:12px}
+.topic .when{color:var(--sea);font-weight:600;font-size:15px}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.plogo{flex:none;width:96px;height:auto}
+.topic p{color:var(--body)}
+.topic .refs{clear:both;margin-top:28px;padding-top:20px;border-top:1px dashed var(--line)}
+.topic:last-child{border-bottom:0}
+@media(max-width:720px){.topic > figure,.topic:nth-child(even) > figure{float:none;width:100%;margin:0 0 20px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{color:var(--sea);text-decoration:none;border:1px solid var(--sea);border-radius:4px;padding:8px 12px;min-height:44px;display:inline-flex;align-items:center;font-size:15px}
+.jump a:hover{background:var(--soft)}
+</style>
+<main>
+<section class="head"><div class="wrap"><h1>Research</h1><p>Quantitative ecology applied to cetaceans: statistical models built on passive acoustic and visual data to follow acoustic activity over large areas and long periods, and to design monitoring that answers management questions.</p>
+<nav class="jump" aria-label="Topics"><a href="#pelagos">Pelagos Sanctuary</a><a href="#blue-whales">Blue whales</a><a href="#dolphins">Small cetaceans</a><a href="#monitoring-design">Monitoring design</a></nav></div></section>
+<div class="wrap">
+<article class="topic" id="pelagos">
+  <figure><div class="ph" data-file="images/sperm-whale.jpg"><img src="images/sperm-whale.jpg" alt="Sperm whale fluke above the sea, with a sailing boat in the distance" onerror="this.remove()"></div><figcaption>© VF Sarano, Longitude 181</figcaption></figure>
+  <div class="txt"><p class="when">Postdoc · MIRACETI · 2026–2027</p><h2>Fin and sperm whales in the Pelagos Sanctuary</h2><p>In the CETAMAR project, I process passive acoustic recordings of sperm whales and fin whales collected at sea in the Pelagos Sanctuary, and build distribution and abundance models that integrate acoustic and visual observations.</p><div class="prow"><p>The project is run with Quiet-Oceans, CEFE-CNRS and ENSTA.</p><img class="plogo" src="images/cetamar-logo.png" alt="CETAMAR project logo"></div></div>
+  
+</article><article class="topic" id="blue-whales">
+  <figure><div class="ph" data-file="images/blue-whales.jpg"><img src="images/blue-whales.jpg" alt="Spectrogram of blue whale songs" onerror="this.remove()"></div><figcaption>© Florian Schulz</figcaption></figure>
+  <div class="txt"><p class="when">PhD · ENSTA · 2022–2025</p><h2>Blue whales in the southern Indian Ocean</h2><p>My PhD used years of recordings from the OHASISBIO hydrophone network to study when and where blue whale populations are acoustically active across the southern Indian Ocean.</p><p>With generalised additive models, I linked their acoustic presence to environmental conditions, an approach I then applied to baleen whales in the northern Mozambique Channel.</p></div>
+  <ul class="pubs refs"><li><span class="me">Michel M.</span> et al., 2025. Modelling the influence of environmental factors on the acoustic presence of blue whale populations in the Southern Indian Ocean. <em>Scientific Reports</em>. <a href="https://doi.org/10.1038/s41598-025-02941-9">doi</a></li><li><span class="me">Michel M.</span> et al., 2026. Ecological habitat characterization of baleen whales in the northern Mozambique Channel. <em>Global Ecology and Conservation</em>. <a href="https://doi.org/10.1016/j.gecco.2026.e04268">doi</a></li><li>Gros-Martial A., …, <span class="me">Michel M.</span> et al., 2026. Cetacean acoustic occurrence in the Southern Ocean from biologged southern elephant seals. <em>Frontiers in Marine Science</em>. <a href="https://doi.org/10.3389/fmars.2026.1832052">doi</a></li></ul>
+</article><article class="topic" id="dolphins">
+  <figure><div class="ph" data-file="images/commerson.jpg"><img src="images/commerson.jpg" alt="Commerson's dolphins" onerror="this.remove()"></div><figcaption>Photo: <a href="https://ileskerguelen.blogspot.com/2019/06/etude-du-dauphin-de-commerson-dans-les.html">Blog officiel du district de Kerguelen, TAAF</a></figcaption></figure>
+  <div class="txt"><p class="when">Collaborations · ENSTA</p><h2>Small cetaceans, from Kerguelen to the Channel</h2><p>Small cetaceans are a growing part of my work. With colleagues at ENSTA, I use long-term passive acoustic records to describe the temporal patterns of dolphin and porpoise acoustic activity, from daily cycles to seasons and years, and to understand what drives them.</p><p>The same approach is applied in very different contexts and areas, from remote subantarctic waters to coastal sites under strong human influence, such as a marine protected area or the surroundings of a major port development.</p></div>
+  <ul class="pubs refs"><li>Béesau J., <span class="me">Michel M.</span> et al. Eleven years of passive acoustic monitoring of harbour porpoises off Calais port: before, during and after a major port extension. <em>In preparation.</em></li><li>Torterotot M., <span class="me">Michel M.</span> et al. Spatio-temporal patterns of small cetacean acoustic activity in the Iroise Marine Natural Park (Brittany, France). <em>In preparation.</em></li><li>Fouin E., <span class="me">Michel M.</span> et al. Diel and seasonal patterns in the acoustic behaviour of Commerson's dolphin in the Gulf of Morbihan, Kerguelen. <em>Global Ecology and Conservation</em>, under review.</li><li>Stavenow Jerremalm J., …, <span class="me">Michel M.</span> et al., 2025. Seasonal and diel diversity in foraging behaviour of harbour porpoises in the Northeast Atlantic. <em>Ecology and Evolution</em>. <a href="https://doi.org/10.1002/ece3.72566">doi</a></li></ul>
+</article><article class="topic" id="monitoring-design">
+  <figure><div class="ph fit" data-file="images/duty-cycle.jpg"><img src="images/duty-cycle.jpg" alt="Figure comparing recording duty cycles" onerror="this.remove()"></div></figure>
+  <div class="txt"><p class="when">Methods · 2022–2025</p><h2>Designing passive acoustic monitoring</h2><p>Recorders often run on a duty cycle, switching on and off to save battery and storage. I used simulations on continuous recordings to measure how much recording effort can be reduced before PAM metrics lose reliability, first for blue whale songs and then for odontocete vocalisations.</p><p>This work feeds into the use of passive acoustics for marine mammal monitoring under the Marine Strategy Framework Directive.</p></div>
+  <ul class="pubs refs"><li><span class="me">Michel M.</span> et al., 2024. Effects of duty cycle on passive acoustic monitoring metrics: the case of blue whale songs. <em>JASA</em>. <a href="https://doi.org/10.1121/10.0025545">doi</a></li><li><span class="me">Michel M.</span> et al., 2025. Effects of duty cycle on passive acoustic monitoring metrics: the case of odontocete vocalizations. <em>JASA</em>. <a href="https://doi.org/10.1121/10.0039925">doi</a></li><li><span class="me">Michel M.</span> et al., 2023. Passive acoustic monitoring for assessing marine mammal populations in European waters: workshop conclusions and perspectives. <em>Marine Policy</em>. <a href="https://doi.org/10.1016/j.marpol.2023.105983">doi</a></li></ul>
+</article>
+</div>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact</h2>
+    <p class="mail"><i class="fa-solid fa-envelope" aria-hidden="true"></i> mathilde_michel@hotmail.fr</p>
+    <p class="small">Marseille area, France</p>
+  </div>
+  <div class="links" aria-label="Profiles">
+    <a href="https://orcid.org/0009-0008-0166-9343"><i class="fa-brands fa-orcid" aria-hidden="true"></i>ORCID</a>
+    <a href="https://www.researchgate.net/profile/Mathilde-Michel-2"><i class="fa-brands fa-researchgate" aria-hidden="true"></i>ResearchGate</a>
+    <a href="https://scholar.google.com/citations?user=B0lPrnEAAAAJ"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+    <a href="https://www.linkedin.com/in/mathilde-michel-bioacoustics"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+    <a href="https://theses.hal.science/tel-05591101"><i class="fa-solid fa-book-open" aria-hidden="true"></i>PhD thesis (HAL)</a>
+  </div>
+</div></footer>
+</body>
+</html>
