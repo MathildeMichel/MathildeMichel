@@ -17,7 +17,7 @@
 
 <style>
 .hero{background:var(--sand);color:var(--ink)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(36px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;padding-block:clamp(36px,5vw,72px)}
 .who{display:flex;gap:20px;align-items:center;margin-bottom:22px}
 .who img{width:104px;height:104px;border-radius:50%;object-fit:cover;border:3px solid var(--foam);flex:none}
 .hero h1{font-size:clamp(40px,5.4vw,60px);color:var(--sea)}
@@ -25,6 +25,7 @@
 @media(max-width:600px){.role{white-space:normal;font-size:17px}}
 .post{margin-top:10px;display:inline-block;padding:6px 12px;border:1px solid var(--spec);border-radius:4px;color:var(--body);font-size:16px;background:var(--card)}
 .post b{color:var(--ink);font-weight:600}
+.thesis{margin-top:12px;font-family:var(--display);font-style:italic;font-size:clamp(18px,1.7vw,22px);line-height:1.3;color:var(--ink);max-width:34ch}
 .avail{margin-top:10px;font-size:clamp(13px,1.2vw,15px);color:var(--body);display:flex;align-items:center;gap:8px;white-space:nowrap}
 @media(max-width:600px){.avail{white-space:normal;font-size:15px}}
 .avail::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--spec);flex:none}
@@ -102,8 +103,10 @@
 <main>
 <section class="hero"><div class="wrap">
   <div>
-    <div class="who"><div><h1>Mathilde Michel</h1><p class="role">Cetacean ecology · Bioacoustics · Quantitative ecology</p><p class="post">Postdoctoral researcher at <b>MIRACETI</b>, Marseille area</p><p class="avail">Open to postdoc and research engineer positions from June 2027</p></div></div>
-    <p class="bio">I am a <b>cetacean ecologist</b> working at the crossroads of <b>underwater bioacoustics</b> and <b>quantitative ecology</b>. I build <b>statistical models</b>, mainly spatio-temporal GAMs and distribution and abundance models, from <b>passive acoustic</b> and visual data, and I use simulations to design monitoring that gives reliable answers. The questions are ecological: when and where cetaceans are acoustically active, how this activity follows the environment, and how it responds to human pressures. I work across <b>taxa</b>, from large baleen whales and sperm whales to dolphins and porpoises, and across <b>regions</b>: the southern Indian Ocean, including its subantarctic waters, the Mozambique Channel, the Mediterranean, and the Atlantic and Channel coasts of France.</p>
+    <div class="who"><div><h1>Dr Mathilde Michel</h1><p class="thesis">Listening to cetaceans to understand when and where they are acoustically active, and why</p><p class="role">Cetacean ecology · Bioacoustics · Quantitative ecology</p><p class="post">Postdoctoral researcher at <b>MIRACETI</b>, Marseille area</p><p class="avail">Open to postdoc and research engineer positions from June 2027</p></div></div>
+    <p class="bio">I am a <b>cetacean ecologist</b> working at the crossroads of <b>underwater bioacoustics</b> and <b>quantitative ecology</b>. My research asks what drives the acoustic activity of whales, dolphins and porpoises across seasons, years and regions. To answer it, I build <b>statistical models</b>, mainly spatio-temporal GAMs and distribution and abundance models, that relate passive acoustic and visual data to environmental conditions, and I use simulations to design monitoring that gives reliable answers.</p>
+    <p class="bio" style="margin-top:12px">The applied side of my work is to turn these data into robust evidence for conservation: identifying important habitats and informing long-term acoustic monitoring, including under the Marine Strategy Framework Directive. I work across <b>taxa</b>, from large baleen whales and sperm whales to dolphins and porpoises, and across <b>regions</b>: the southern Indian Ocean, including its subantarctic waters, the Mozambique Channel, the Mediterranean, and the Atlantic and Channel coasts of France.</p>
+    <p class="bio" style="margin-top:12px">If you would like to collaborate or discuss a project, feel free to <a href="#contact" style="color:var(--sea)">get in touch</a>.</p>
     <div class="links">
       <a href="research.html">My research</a>
       <a href="cv.html">Curriculum vitae</a>
